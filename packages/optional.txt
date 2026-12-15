@@ -1,0 +1,27 @@
+# Group: optional
+# Stock apps that are useless or redundant on a projector. Pick what you do not use.
+# Format: <package>  # <note>
+
+com.android.chrome                         # heavy on 1 GB RAM
+com.yandex.browser.tv                      # replaced by TV Bro (WebView build)
+com.mxtech.videoplayer.ad                  # MX Player, ad-supported build
+com.amazon.avod.thirdpartyclient           # Prime Video
+com.waxrain.airplayer2                     # AirPlay receiver, ~70 MB resident when idle
+com.smart.tv.launcher                      # unused extra launcher
+com.ht1.launcher                           # unused extra launcher
+com.droidlogic.inputmethod.remote          # second on-screen keyboard
+com.android.camera2                        # camera
+com.android.deskclock                      # clock
+com.android.printspooler                   # printing
+com.android.gallery3d                      # gallery
+com.droidlogic.musicplayer                 # music player
+com.droidlogic.mediacenter                 # DLNA media center
+com.google.android.syncadapters.calendar   # calendar sync
+com.google.android.syncadapters.contacts   # contacts sync
+com.google.android.tvrecommendations       # Google recommendations
+com.google.android.atv.widget              # Android TV widget
+com.google.android.katniss                 # Google voice search (no microphone remote)
+com.google.android.leanbacklauncher        # stock Google launcher, not used on this firmware
+com.google.android.youtube.tv              # official YouTube; started itself at boot (replaced by SmartTube)
+com.android.bluetooth                      # Bluetooth stack. The firmware turns Bluetooth back on at every boot,
+                                           # so only disabling the package keeps it off. Skip if you use BT audio.

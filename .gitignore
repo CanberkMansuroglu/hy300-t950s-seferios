@@ -1,0 +1,8 @@
+# local measurement output and anything pulled from the device
+reports/
+*.apk
+*.bmp
+*.img
+*.zip
+__pycache__/
+.DS_Store

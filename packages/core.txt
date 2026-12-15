@@ -1,0 +1,15 @@
+# Group: core
+# Vendor adware, stores and over-privileged vendor services.
+# Disabling these did not break anything on the test unit.
+# Format: <package>  # <note>
+
+com.jiumao.screen.systemadplayer      # ad player ("systemadplayer"), talks to api.360mads.com over plain HTTP
+com.master.tv.market                  # vendor app market
+com.overseas.store.appstore           # "AppStore" tile; was re-enabled by something after the first disable
+com.android.mgstv                     # Mango TV (China-oriented streaming app)
+com.nmvdo.tv                          # third-party video/IPTV app
+com.unitvnet.tvod                     # UniTV
+com.define.shellservice               # ShellService.apk: install/delete packages, accessibility, boot, write secure settings
+com.fb                                # JMFactory.apk: likely a factory test tool, same broad permission set
+com.master.accessibility              # NetflixMouse.apk: remote-mouse accessibility service, contains "pm install -r"
+com.droidlogic.updater                # vendor OTA updater

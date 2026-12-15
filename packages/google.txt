@@ -1,0 +1,9 @@
+# Group: google
+# Google Play services and Play Store. Largest single memory saving, largest trade-off:
+# no Play Store, no Google account sync. SmartTube and tabii kept working without them
+# on the test unit. Apps must then be installed with `adb install`.
+# Format: <package>  # <note>
+
+com.google.android.gms      # Google Play services
+com.google.android.gsf      # Google Services Framework
+com.android.vending         # Play Store

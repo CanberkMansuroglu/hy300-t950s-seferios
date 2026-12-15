@@ -1,0 +1,10 @@
+# Group: launcher-chain
+# DANGER: only disable these AFTER a launcher carrying the HOME.JM category is installed
+# (see scripts/20-patch-launcher.sh). Without one the device boots to a blank
+# "FallbackHome" screen. adb still works in that state, so it is recoverable:
+#   adb shell pm enable com.jm.jmlauncher
+#   adb shell pm enable com.htc.htclauncherhighenglishd08
+# Format: <package>  # <note>
+
+com.jm.jmlauncher                    # JmLauncher.apk, 25 KB trampoline; the only stock holder of android.intent.category.HOME.JM
+com.htc.htclauncherhighenglishd08    # the visible stock home screen (ads, remote config, Tinker hot-patching, Umeng)
