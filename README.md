@@ -68,6 +68,10 @@ shell/aliases.zsh                       günlük kısayollar: projeksiyon, hdmi
 
 Hiçbir paket silinmedi. `scripts/11-enable-packages.sh all` hepsini geri açar. Diğer değişikliklerin geri alma adımları: [Rehber §11](docs/rehber.md#11-geri-alma). Fabrika ayarlarına dönüş `/data` altındaki her şeyi (klavye düzeni, yedekler) siler.
 
+## Daha fazla
+
+Projenin kısa anlatımı ve ekran görüntüleri: [canberkmansuroglu.com/atolye/projektor](https://canberkmansuroglu.com/atolye/projektor/)
+
 ## Lisans
 
 Betikler ve belgeler [MIT](LICENSE). Depo üçüncü taraf APK ya da üreticiye ait görsel içermez. `scripts/20-patch-launcher.sh`, GPL-3.0 lisanslı [TV Launcher](https://f-droid.org/packages/com.tvlauncher/) uygulamasını F-Droid'den indirip senin makinende yamalar.

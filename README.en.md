@@ -68,6 +68,10 @@ shell/aliases.zsh                       daily shortcuts: projeksiyon, hdmi
 
 No package was uninstalled. `scripts/11-enable-packages.sh all` re-enables everything. Undo steps for the other changes: [Guide §11](docs/guide.en.md#11-undo). A factory reset erases everything under `/data` (keyboard files, backups).
 
+## More
+
+Short write-up and screenshots: [canberkmansuroglu.com/en/workshop/projektor](https://canberkmansuroglu.com/en/workshop/projektor/)
+
 ## License
 
 Scripts and documents are [MIT](LICENSE). The repository contains no third-party APKs and no vendor artwork. `scripts/20-patch-launcher.sh` downloads the GPL-3.0 [TV Launcher](https://f-droid.org/packages/com.tvlauncher/) from F-Droid and patches it on your own machine.
